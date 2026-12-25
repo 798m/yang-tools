@@ -1,0 +1,147 @@
+/* India Life Toolbox - bilingual emergency phrase cards (data)
+ * Scenes: food / travel / shopping / hospital / hotel / repair / bank / weather / help / daily
+ * Each item: {id, scene, zh, en, gu, hi, note}
+ * zh=中文 en=English gu=ગુજરાતી (Gujarati, Surat/Kamrej) hi=हिन्दी (Hindi)
+ * note=中文使用提示。给对方看时优先点开大字层，古吉拉特语在当地最管用。
+ */
+window.PHRASES = [
+  /* ===== food 外卖取餐 (12) ===== */
+  {id:"food-01",scene:"food",zh:"到了请给我打电话",en:"Please call me when you arrive.",gu:"તમે પહોંચો ત્યારે મહેરબાની કરીને મને ફોન કરો.",hi:"जब आप पहुँचें तो कृपया मुझे फोन करें।",note:"下单备注/给骑手看；不懂英语时最关键一句"},
+  {id:"food-02",scene:"food",zh:"我已经在大门口等你了",en:"I am already waiting at the main gate.",gu:"હું પહેલેથી જ મુખ્ય દરવાજા પાસે રાહ જોઈ રહ્યો છું.",hi:"मैं पहले से ही मुख्य गेट पर इंतज़ार कर रहा हूँ।",note:"骑手找不到人时发/给他看"},
+  {id:"food-03",scene:"food",zh:"请到大门口，我出来取餐",en:"Please come to the main gate. I will come out to collect the food.",gu:"મહેરબાની કરીને મુખ્ય દરવાજા પાસે આવો. હું બહાર આવીને ખાવાનું લઈ લઈશ.",hi:"कृपया मुख्य गेट पर आइए। मैं बाहर आकर खाना ले लूँगा।",note:"宿舍/工厂门禁进不去时用"},
+  {id:"food-04",scene:"food",zh:"不要辣，一点辣都不要",en:"No chilli at all, please. Not spicy.",gu:"બિલકુલ મરચું નહીં, મહેરબાની કરીને. તીખું નથી જોઈતું.",hi:"बिल्कुल मिर्च नहीं, कृपया। तीखा नहीं चाहिए।",note:"印度菜默认偏辣，要强调一点都不要"},
+  {id:"food-05",scene:"food",zh:"少辣，微辣就可以",en:"Less spicy, please. Only a little chilli.",gu:"ઓછું તીખું, મહેરબાની કરીને. થોડું જ મરચું નાખો.",hi:"कम तीखा, कृपया। सिर्फ़ थोड़ी सी मिर्च डालिए।",note:"能吃一点辣时用"},
+  {id:"food-06",scene:"food",zh:"我要纯素的，不要肉和蛋",en:"I want pure vegetarian food. No meat and no egg.",gu:"મને શુદ્ધ શાકાહારી ખાવાનું જોઈએ છે. માંસ અને ઈંડું નહીં.",hi:"मुझे शुद्ध शाकाहारी खाना चाहिए। मांस और अंडा नहीं।",note:"pure veg 在印度是固定说法"},
+  {id:"food-07",scene:"food",zh:"不要洋葱和大蒜",en:"No onion and no garlic, please.",gu:"ડુંગળી અને લસણ નહીં, મહેરબાની કરીને.",hi:"प्याज़ और लहसुन नहीं, कृपया।",note:"Jain 餐也是这个要求，可直接说 Jain"},
+  {id:"food-08",scene:"food",zh:"请打包带走",en:"Please pack it for takeaway.",gu:"મહેરબાની કરીને પાર્સલ કરી આપો.",hi:"कृपया पैक करके दीजिए।",note:"当地打包常说 parcel"},
+  {id:"food-09",scene:"food",zh:"请给我账单",en:"Please give me the bill.",gu:"મહેરબાની કરીને મને બિલ આપો.",hi:"कृपया मुझे बिल दीजिए।",note:"结账/报销留票时用"},
+  {id:"food-10",scene:"food",zh:"请给我一杯水",en:"Please give me a glass of water.",gu:"મહેરબાની કરીને મને એક ગ્લાસ પાણી આપો.",hi:"कृपया मुझे एक गिलास पानी दीजिए।",note:"要瓶装水可指着瓶子再说这句"},
+  {id:"food-11",scene:"food",zh:"这是刚做的、热的吗？",en:"Is this freshly made and hot?",gu:"શું આ તાજું બનાવેલું અને ગરમ છે?",hi:"क्या यह ताज़ा बना हुआ और गरम है?",note:"买熟食怕放久了时问"},
+  {id:"food-12",scene:"food",zh:"请送到这个地址",en:"Please deliver to this address.",gu:"મહેરબાની કરીને આ સરનામે પહોંચાડો.",hi:"कृपया इस पते पर पहुँचाइए।",note:"说完把地址/地图定位给他看"},
+
+  /* ===== travel 打车出行 (12) ===== */
+  {id:"travel-01",scene:"travel",zh:"请去这个地址",en:"Please go to this address.",gu:"મહેરબાની કરીને આ સરનામે જાઓ.",hi:"कृपया इस पते पर चलिए।",note:"配合手机地图/地址截图一起给司机看"},
+  {id:"travel-02",scene:"travel",zh:"就在这里停车",en:"Please stop here.",gu:"મહેરબાની કરીને અહીં વાહન ઊભું રાખો.",hi:"कृपया यहाँ रुकिए।",note:"到地方了喊停"},
+  {id:"travel-03",scene:"travel",zh:"请等我一下，五分钟",en:"Please wait for me for five minutes.",gu:"મહેરબાની કરીને પાંચ મિનિટ મારી રાહ જુઓ.",hi:"कृपया पाँच मिनट मेरा इंतज़ार कीजिए।",note:"下车取东西时用，手指比个 5"},
+  {id:"travel-04",scene:"travel",zh:"到那里多少钱？",en:"How much will it cost to go there?",gu:"ત્યાં જવાના કેટલા પૈસા થશે?",hi:"वहाँ जाने के कितने पैसे होंगे?",note:"上车前先问价，配合指地图"},
+  {id:"travel-05",scene:"travel",zh:"太贵了，便宜一点",en:"That is too expensive. Please give a lower price.",gu:"એ બહુ મોંઘું છે. મહેરબાની કરીને ઓછા પૈસા કહો.",hi:"यह बहुत महँगा है। कृपया कम दाम बताइए।",note:"嘟嘟车/出租议价通用"},
+  {id:"travel-06",scene:"travel",zh:"请打表计价",en:"Please use the meter.",gu:"મહેરબાની કરીને મીટર ચાલુ કરો.",hi:"कृपया मीटर चालू कीजिए।",note:"司机不打表漫天要价时用"},
+  {id:"travel-07",scene:"travel",zh:"请开慢一点，注意安全",en:"Please drive slowly and safely.",gu:"મહેરબાની કરીને ધીમે અને સાવધાનીથી ચલાવો.",hi:"कृपया धीरे और सावधानी से चलाइए।",note:"司机开太快时用"},
+  {id:"travel-08",scene:"travel",zh:"前面左转",en:"Turn left ahead.",gu:"આગળ ડાબી બાજુ વળો.",hi:"आगे बाईं ओर मुड़िए।",note:"配合手势指左边"},
+  {id:"travel-09",scene:"travel",zh:"前面右转",en:"Turn right ahead.",gu:"આગળ જમણી બાજુ વળો.",hi:"आगे दाईं ओर मुड़िए।",note:"配合手势指右边"},
+  {id:"travel-10",scene:"travel",zh:"我赶时间，请快一点",en:"I am in a hurry. Please go a little faster.",gu:"મને ઉતાવળ છે. મહેરબાની કરીને થોડું જલ્દી ચલાવો.",hi:"मुझे जल्दी है। कृपया थोड़ा तेज़ चलाइए।",note:"赶飞机/火车时用，别催太狠"},
+  {id:"travel-11",scene:"travel",zh:"请把空调打开",en:"Please turn on the AC.",gu:"મહેરબાની કરીને એસી ચાલુ કરો.",hi:"कृपया एसी चालू कीजिए।",note:"印度天热，专车里用"},
+  {id:"travel-12",scene:"travel",zh:"请在大门口放我下车",en:"Please drop me at the main gate.",gu:"મહેરબાની કરીને મને મુખ્ય દરવાજા પાસે ઉતારો.",hi:"कृपया मुझे मुख्य गेट पर उतार दीजिए।",note:"回宿舍/工厂时用"},
+
+  /* ===== shopping 购物 (12) ===== */
+  {id:"shopping-01",scene:"shopping",zh:"这个多少钱？",en:"How much is this?",gu:"આના કેટલા પૈસા છે?",hi:"यह कितने का है?",note:"指着东西问，让他写数字"},
+  {id:"shopping-02",scene:"shopping",zh:"太贵了，便宜一点吧",en:"It is too expensive. Please make it cheaper.",gu:"એ બહુ મોંઘું છે. મહેરબાની કરીને સસ્તું કરો.",hi:"यह बहुत महँगा है। कृपया सस्ता कीजिए।",note:"市场议价第一句"},
+  {id:"shopping-03",scene:"shopping",zh:"这是固定价吗？不能少吗？",en:"Is this a fixed price? Can you not reduce it?",gu:"શું આ ફિક્સ ભાવ છે? ઓછું નહીં થાય?",hi:"क्या यह फिक्स दाम है? कम नहीं होगा?",note:"确认能不能砍价"},
+  {id:"shopping-04",scene:"shopping",zh:"给我打个折吧",en:"Please give me a discount.",gu:"મહેરબાની કરીને મને ડિસ્કાઉન્ટ આપો.",hi:"कृपया मुझे डिस्काउंट दीजिए।",note:"买多件时一起谈"},
+  {id:"shopping-05",scene:"shopping",zh:"请给我看另一个",en:"Please show me another one.",gu:"મહેરબાની કરીને મને બીજું બતાવો.",hi:"कृपया मुझे दूसरा दिखाइए।",note:"换款式/换颜色时用"},
+  {id:"shopping-06",scene:"shopping",zh:"有大一号 / 小一号的吗？",en:"Do you have a bigger size? Do you have a smaller size?",gu:"શું તમારી પાસે મોટી સાઈઝ છે? શું નાની સાઈઝ છે?",hi:"क्या आपके पास बड़ा साइज़ है? क्या छोटा साइज़ है?",note:"买衣服鞋子，指大/小比手势"},
+  {id:"shopping-07",scene:"shopping",zh:"我先看看，不用跟着我",en:"I am just looking. Please do not follow me.",gu:"હું ફક્ત જોઈ રહ્યો છું. મહેરબાની કરીને મારી પાછળ ન આવો.",hi:"मैं सिर्फ़ देख रहा हूँ। कृपया मेरे पीछे मत आइए।",note:"店员太热情时礼貌拒绝"},
+  {id:"shopping-08",scene:"shopping",zh:"我要这个，请包起来",en:"I will take this. Please pack it.",gu:"હું આ લઈશ. મહેરબાની કરીને પેક કરી આપો.",hi:"मैं यह लूँगा। कृपया पैक कर दीजिए।",note:"决定买了时用"},
+  {id:"shopping-09",scene:"shopping",zh:"请给我收据/发票",en:"Please give me a receipt.",gu:"મહેરબાની કરીને મને રસીદ આપો.",hi:"कृपया मुझे रसीद दीजिए।",note:"退换货、报销都要留"},
+  {id:"shopping-10",scene:"shopping",zh:"可以刷卡吗？还是只能现金？",en:"Can I pay by card, or cash only?",gu:"શું હું કાર્ડથી ચૂકવણી કરી શકું, કે ફક્ત રોકડા જ?",hi:"क्या मैं कार्ड से भुगतान कर सकता हूँ, या सिर्फ़ नकद?",note:"中国 Visa 卡先问能不能刷"},
+  {id:"shopping-11",scene:"shopping",zh:"你们有这个吗？",en:"Do you have this?",gu:"શું તમારી પાસે આ છે?",hi:"क्या आपके पास यह है?",note:"配合照片/实物指给他看"},
+  {id:"shopping-12",scene:"shopping",zh:"谢谢，我再想想，改天来",en:"Thank you. I will think about it and come another day.",gu:"આભાર. હું વિચારીને બીજા દિવસે આવીશ.",hi:"धन्यवाद। मैं सोचकर किसी और दिन आऊँगा।",note:"不想买时体面离场"},
+
+  /* ===== hospital 医院 (12) ===== */
+  {id:"hospital-01",scene:"hospital",zh:"我头疼",en:"I have a headache.",gu:"મને માથું દુખે છે.",hi:"मुझे सिर दर्द है।",note:"指着头说更清楚"},
+  {id:"hospital-02",scene:"hospital",zh:"我发烧了",en:"I have a fever.",gu:"મને તાવ છે.",hi:"मुझे बुखार है।",note:"有体温数字就写下来给他看"},
+  {id:"hospital-03",scene:"hospital",zh:"我肚子疼",en:"I have stomach pain.",gu:"મને પેટમાં દુખાવો છે.",hi:"मुझे पेट में दर्द है।",note:"指具体位置"},
+  {id:"hospital-04",scene:"hospital",zh:"我对这个过敏",en:"I am allergic to this.",gu:"મને આનાથી એલર્જી છે.",hi:"मुझे इससे एलर्जी है।",note:"指药物/食物，过敏史务必说清"},
+  {id:"hospital-05",scene:"hospital",zh:"附近药房在哪里？",en:"Where is the nearest pharmacy?",gu:"નજીકમાં દવાની દુકાન ક્યાં છે?",hi:"पास में दवाई की दुकान कहाँ है?",note:"pharmacy / medical store 都能懂"},
+  {id:"hospital-06",scene:"hospital",zh:"我需要看医生",en:"I need to see a doctor.",gu:"મારે ડૉક્ટરને બતાવવું છે.",hi:"मुझे डॉक्टर को दिखाना है।",note:"到医院/诊所先说这句"},
+  {id:"hospital-07",scene:"hospital",zh:"我咳嗽、感冒了",en:"I have a cough and a cold.",gu:"મને ખાંસી અને શરદી છે.",hi:"मुझे खाँसी और ज़ुकाम है।",note:"买感冒药时用"},
+  {id:"hospital-08",scene:"hospital",zh:"我吐了，还拉肚子",en:"I have been vomiting and I have diarrhoea.",gu:"મને ઊલટી થાય છે અને ઝાડા પણ છે.",hi:"मुझे उल्टी हो रही है और दस्त भी हैं।",note:"肠胃炎脱水要及时就医补水"},
+  {id:"hospital-09",scene:"hospital",zh:"我受伤了，在流血",en:"I am injured and bleeding.",gu:"મને ઈજા થઈ છે અને લોહી નીકળી રહ્યું છે.",hi:"मुझे चोट लगी है और खून निकल रहा है।",note:"紧急情况配合求助场景的救护车"},
+  {id:"hospital-10",scene:"hospital",zh:"这个药怎么吃？一天几次？",en:"How should I take this medicine? How many times a day?",gu:"આ દવા કેવી રીતે લેવાની છે? દિવસમાં કેટલી વાર?",hi:"यह दवाई कैसे लेनी है? दिन में कितनी बार?",note:"让他把次数写在药盒上"},
+  {id:"hospital-11",scene:"hospital",zh:"这里疼",en:"It hurts here.",gu:"અહીં દુખે છે.",hi:"यहाँ दर्द है।",note:"指着疼的地方说"},
+  {id:"hospital-12",scene:"hospital",zh:"我不舒服，需要休息/病假证明",en:"I am not feeling well. I need rest and a medical certificate.",gu:"મને સારું નથી લાગતું. મારે આરામ અને મેડિકલ સર્ટિફિકેટ જોઈએ છે.",hi:"मेरी तबीयत ठीक नहीं है। मुझे आराम और मेडिकल सर्टिफिकेट चाहिए।",note:"请病假时用"},
+
+  /* ===== hotel 酒店 (12) ===== */
+  {id:"hotel-01",scene:"hotel",zh:"我有预订，名字是这个",en:"I have a booking. This is my name.",gu:"મારું બુકિંગ છે. આ મારું નામ છે.",hi:"मेरी बुकिंग है। यह मेरा नाम है।",note:"把护照/预订截图一起给前台"},
+  {id:"hotel-02",scene:"hotel",zh:"还有空房吗？一晚多少钱？",en:"Do you have a vacant room? How much for one night?",gu:"શું ખાલી રૂમ છે? એક રાતના કેટલા પૈસા?",hi:"क्या खाली कमरा है? एक रात का कितना होगा?",note:"没预订直接walk-in时问"},
+  {id:"hotel-03",scene:"hotel",zh:"房间里没有热水",en:"There is no hot water in my room.",gu:"મારા રૂમમાં ગરમ પાણી નથી આવતું.",hi:"मेरे कमरे में गरम पानी नहीं आ रहा है।",note:"印度酒店热水常要开加热器，先问开关"},
+  {id:"hotel-04",scene:"hotel",zh:"WiFi 密码是多少？",en:"What is the WiFi password?",gu:"વાઈફાઈનો પાસવર્ડ શું છે?",hi:"वाईफाई का पासवर्ड क्या है?",note:"让他写下来，大小写看清"},
+  {id:"hotel-05",scene:"hotel",zh:"空调坏了，不制冷",en:"The AC is not working. It is not cooling.",gu:"એસી કામ નથી કરતું. ઠંડું નથી થતું.",hi:"एसी काम नहीं कर रहा है। ठंडा नहीं हो रहा है।",note:"报修/换房时用"},
+  {id:"hotel-06",scene:"hotel",zh:"请打扫房间，换毛巾",en:"Please clean my room and change the towels.",gu:"મહેરબાની કરીને મારો રૂમ સાફ કરો અને ટુવાલ બદલો.",hi:"कृपया मेरा कमरा साफ़ कीजिए और तौलिए बदल दीजिए।",note:"出门前挂牌或跟前台说"},
+  {id:"hotel-07",scene:"hotel",zh:"退房时间是几点？",en:"What time is check-out?",gu:"ચેક-આઉટનો સમય કેટલા વાગ્યે છે?",hi:"चेक-आउट का समय कितने बजे है?",note:"让他写数字时间"},
+  {id:"hotel-08",scene:"hotel",zh:"我想多住一晚",en:"I would like to stay one more night.",gu:"હું એક રાત વધુ રોકાવા માંગું છું.",hi:"मैं एक रात और रुकना चाहता हूँ।",note:"续住先确认价格"},
+  {id:"hotel-09",scene:"hotel",zh:"请给我一间安静的房间",en:"Please give me a quiet room.",gu:"મહેરબાની કરીને મને શાંત રૂમ આપો.",hi:"कृपया मुझे एक शांत कमरा दीजिए।",note:"怕吵、倒时差时提"},
+  {id:"hotel-10",scene:"hotel",zh:"早餐几点？在哪里吃？",en:"What time is breakfast, and where?",gu:"નાસ્તો કેટલા વાગ્યે છે, અને ક્યાં છે?",hi:"नाश्ता कितने बजे है, और कहाँ है?",note:"入住时一起问清"},
+  {id:"hotel-11",scene:"hotel",zh:"我房卡丢了",en:"I have lost my room key card.",gu:"મારું રૂમનું કાર્ડ ખોવાઈ ગયું છે.",hi:"मेरा कमरे का कार्ड खो गया है।",note:"带证件去前台补办"},
+  {id:"hotel-12",scene:"hotel",zh:"请再给我一条毯子",en:"Please give me one more blanket.",gu:"મહેરબાની કરીને મને એક વધુ ધાબળો આપો.",hi:"कृपया मुझे एक और कंबल दीजिए।",note:"空调太冷/冬天用"},
+
+  /* ===== help 求助 (12) ===== */
+  {id:"help-01",scene:"help",zh:"我迷路了",en:"I am lost.",gu:"હું રસ્તો ભૂલી ગયો છું.",hi:"मैं रास्ता भूल गया हूँ।",note:"配合地图定位给对方看"},
+  {id:"help-02",scene:"help",zh:"请帮我报警",en:"Please call the police for me.",gu:"મહેરબાની કરીને મારા માટે પોલીસને ફોન કરો.",hi:"कृपया मेरे लिए पुलिस को फोन कीजिए।",note:"印度报警电话 112（紧急通用）"},
+  {id:"help-03",scene:"help",zh:"请帮我叫救护车",en:"Please call an ambulance for me.",gu:"મહેરબાની કરીને મારા માટે એમ્બ્યુલન્સ બોલાવો.",hi:"कृपया मेरे लिए एम्बुलेंस बुलाइए।",note:"印度急救也可打 108 / 112"},
+  {id:"help-04",scene:"help",zh:"请帮帮我",en:"Please help me.",gu:"મહેરબાની કરીને મને મદદ કરો.",hi:"कृपया मेरी मदद कीजिए।",note:"万能求助开场白"},
+  {id:"help-05",scene:"help",zh:"我听不懂，请写下来",en:"I do not understand. Please write it down.",gu:"મને સમજાતું નથી. મહેરબાની કરીને લખીને આપો.",hi:"मुझे समझ नहीं आता। कृपया लिखकर दीजिए।",note:"数字/地址写下来最靠谱，再拍照翻译"},
+  {id:"help-06",scene:"help",zh:"请说慢一点",en:"Please speak slowly.",gu:"મહેરબાની કરીને ધીમે બોલો.",hi:"कृपया धीरे बोलिए।",note:"对方语速太快时用"},
+  {id:"help-07",scene:"help",zh:"我手机没电了，能充电吗？",en:"My phone battery is dead. Can I charge it here?",gu:"મારા ફોનની બેટરી પૂરી થઈ ગઈ છે. શું હું અહીં ચાર્જ કરી શકું?",hi:"मेरे फोन की बैटरी ख़त्म हो गई है। क्या मैं यहाँ चार्ज कर सकता हूँ?",note:"带充电线，找店铺/酒店"},
+  {id:"help-08",scene:"help",zh:"我钱包/手机丢了",en:"I have lost my wallet and phone.",gu:"મારું પાકીટ અને ફોન ખોવાઈ ગયા છે.",hi:"मेरा बटुआ और फोन खो गए हैं।",note:"先报警备案，再联系公司/使馆"},
+  {id:"help-09",scene:"help",zh:"危险！请小心",en:"Danger! Please be careful.",gu:"જોખમ છે! મહેરબાની કરીને સાવધાન રહો.",hi:"खतरा है! कृपया सावधान रहिए।",note:"提醒他人注意安全"},
+  {id:"help-10",scene:"help",zh:"请帮我打这个电话",en:"Please help me call this number.",gu:"મહેરબાની કરીને મને આ નંબર પર ફોન કરવામાં મદદ કરો.",hi:"कृपया मुझे इस नंबर पर फोन करने में मदद कीजिए।",note:"把同事/公司号码给他看"},
+  {id:"help-11",scene:"help",zh:"我不会说英语，我是中国人",en:"I do not speak English. I am from China.",gu:"મને અંગ્રેજી નથી આવડતું. હું ચીનથી છું.",hi:"मुझे अंग्रेज़ी नहीं आती। मैं चीन से हूँ।",note:"先表明身份，对方会放慢/找人帮忙"},
+  {id:"help-12",scene:"help",zh:"这个地方在哪里？请指给我看",en:"Where is this place? Please show me on the map.",gu:"આ જગ્યા ક્યાં છે? મહેરબાની કરીને મને નકશામાં બતાવો.",hi:"यह जगह कहाँ है? कृपया मुझे नक्शे में दिखाइए।",note:"把地名/地图打开给他指"},
+
+  /* ===== daily 日常 (12) ===== */
+  {id:"daily-01",scene:"daily",zh:"你好",en:"Hello. Namaste.",gu:"નમસ્તે.",hi:"नमस्ते।",note:"Namaste 是印度通用问候，双手合十更礼貌"},
+  {id:"daily-02",scene:"daily",zh:"谢谢你",en:"Thank you very much.",gu:"તમારો ખૂબ ખૂબ આભાર.",hi:"आपका बहुत-बहुत धन्यवाद।",note:"古吉拉特语 aabhar 当地人听了很开心"},
+  {id:"daily-03",scene:"daily",zh:"对不起",en:"I am sorry.",gu:"મને માફ કરો.",hi:"मुझे माफ़ कीजिए।",note:"撞到人/迟到时用"},
+  {id:"daily-04",scene:"daily",zh:"是的 / 不是",en:"Yes. / No.",gu:"હા. / ના.",hi:"हाँ। / नहीं।",note:"ha / na，配合点头摇头"},
+  {id:"daily-05",scene:"daily",zh:"早上好",en:"Good morning.",gu:"સુપ્રભાત.",hi:"सुप्रभात।",note:"上午打招呼"},
+  {id:"daily-06",scene:"daily",zh:"你好吗？",en:"How are you?",gu:"તમે કેમ છો?",hi:"आप कैसे हैं?",note:"kem cho 是古吉拉特日常问候"},
+  {id:"daily-07",scene:"daily",zh:"请等一下",en:"Please wait a moment.",gu:"મહેરબાની કરીને થોડી વાર રાહ જુઓ.",hi:"कृपया थोड़ी देर रुकिए।",note:"通用等一下，手掌向下压一压"},
+  {id:"daily-08",scene:"daily",zh:"厕所在哪里？",en:"Where is the toilet?",gu:"શૌચાલય ક્યાં છે?",hi:"शौचालय कहाँ है?",note:"washroom 也能懂"},
+  {id:"daily-09",scene:"daily",zh:"现在几点？",en:"What time is it now?",gu:"અત્યારે કેટલા વાગ્યા છે?",hi:"अभी कितने बजे हैं?",note:"让他指手表/写数字"},
+  {id:"daily-10",scene:"daily",zh:"今天 / 明天",en:"Today. / Tomorrow.",gu:"આજે. / કાલે.",hi:"आज। / कल।",note:"约时间时指日历确认日期"},
+  {id:"daily-11",scene:"daily",zh:"再见，明天见",en:"Goodbye. See you tomorrow.",gu:"આવજો. કાલે મળીએ.",hi:"अलविदा। कल मिलते हैं।",note:"aavjo 是古吉拉特式告别"},
+  {id:"daily-12",scene:"daily",zh:"没关系，不用担心",en:"It is okay. Do not worry.",gu:"કંઈ વાંધો નહીં. ચિંતા ન કરો.",hi:"कोई बात नहीं। चिंता मत कीजिए।",note:"安慰对方/表示不介意"},
+
+  /* ===== repair 维修/房东 (12) ===== */
+  {id:"repair-01",scene:"repair",zh:"水管漏水了，请尽快来修",en:"The water pipe is leaking. Please come and repair it as soon as possible.",gu:"પાણીની પાઇપમાંથી લીકેજ થાય છે. મહેરબાની કરીને જલ્દી આવીને રિપેર કરો.",hi:"पानी की पाइप से लीकेज हो रहा है। कृपया जल्द आकर ठीक कीजिए।",note:"给房东/物业看，配合漏水照片"},
+  {id:"repair-02",scene:"repair",zh:"停电了，什么时候来电？",en:"There is a power cut. When will the electricity come back?",gu:"વીજળી ગઈ છે. વીજળી ક્યારે પાછી આવશે?",hi:"बिजली चली गई है। बिजली कब वापस आएगी?",note:"先确认是全楼停电还是只有自己房间"},
+  {id:"repair-03",scene:"repair",zh:"空调坏了，请派人来维修",en:"The AC is broken. Please send someone to repair it.",gu:"એસી બગડી ગયું છે. મહેરબાની કરીને રિપેર કરવા માટે કોઈને મોકલો.",hi:"एसी खराब हो गया है। कृपया मरम्मत के लिए किसी को भेजिए।",note:"给房东/前台，不制冷还是不启动可指着空调比划"},
+  {id:"repair-04",scene:"repair",zh:"请派水电工来我房间",en:"Please send a plumber or electrician to my room.",gu:"મહેરબાની કરીને મારા રૂમમાં પ્લમ્બર અથવા ઇલેક્ટ્રિશિયનને મોકલો.",hi:"कृपया मेरे कमरे में प्लंबर या इलेक्ट्रीशियन को भेजिए।",note:"说完把房号写给他看"},
+  {id:"repair-05",scene:"repair",zh:"水龙头坏了，一直滴水",en:"The tap is broken and keeps dripping.",gu:"નળ બગડી ગયો છે અને સતત ટપકે છે.",hi:"नल खराब हो गया है और लगातार टपक रहा है।",note:"滴水浪费水，夜里也吵"},
+  {id:"repair-06",scene:"repair",zh:"下水道堵了，水下不去",en:"The drain is blocked. The water is not going down.",gu:"ડ્રેનેજ બ્લોક થઈ ગયું છે. પાણી નીચે જતું નથી.",hi:"नाली जाम हो गई है। पानी नीचे नहीं जा रहा है।",note:"浴室/厨房积水时用"},
+  {id:"repair-07",scene:"repair",zh:"门锁坏了，我打不开门",en:"The door lock is broken. I cannot open the door.",gu:"દરવાજાનું તાળું બગડી ગયું છે. મારાથી દરવાજો ખૂલતો નથી.",hi:"दरवाज़े का ताला खराब हो गया है। मुझसे दरवाज़ा नहीं खुल रहा है।",note:"被锁门外时配合求助场景，带证件证明身份"},
+  {id:"repair-08",scene:"repair",zh:"热水器不工作，没有热水",en:"The water heater is not working. There is no hot water.",gu:"ગીઝર કામ કરતું નથી. ગરમ પાણી આવતું નથી.",hi:"गीज़र काम नहीं कर रहा है। गरम पानी नहीं आ रहा है।",note:"印度热水器常叫 geyser，先确认开关和指示灯"},
+  {id:"repair-09",scene:"repair",zh:"房间的灯坏了，请换一个灯泡",en:"The light in my room is not working. Please change the bulb.",gu:"મારા રૂમની લાઇટ કામ કરતી નથી. મહેરબાની કરીને બલ્બ બદલી આપો.",hi:"मेरे कमरे की लाइट काम नहीं कर रही है। कृपया बल्ब बदल दीजिए।",note:"先看走廊灯亮不亮，排除停电"},
+  {id:"repair-10",scene:"repair",zh:"窗户关不上，雨水会进来",en:"The window does not close properly. Rainwater will come in.",gu:"બારી બરાબર બંધ થતી નથી. વરસાદનું પાણી અંદર આવશે.",hi:"खिड़की ठीक से बंद नहीं होती है। बारिश का पानी अंदर आएगा।",note:"雨季前检查窗户"},
+  {id:"repair-11",scene:"repair",zh:"维修费用谁承担？房东付还是我付？",en:"Who will pay for the repair, the landlord or me?",gu:"રિપેરનો ખર્ચ કોણ આપશે, મકાનમાલિક કે હું?",hi:"मरम्मत का खर्च कौन देगा, मकान मालिक या मैं?",note:"修之前先问清，保留聊天记录和收据"},
+  {id:"repair-12",scene:"repair",zh:"请今天修好，这个很急",en:"Please repair it today. This is urgent.",gu:"મહેરબાની કરીને આજે જ રિપેર કરી આપો. આ બહુ જરૂરી છે.",hi:"कृपया आज ही ठीक कर दीजिए। यह बहुत ज़रूरी है।",note:"漏水停电等影响住宿时强调"},
+
+  /* ===== bank 银行/手机充值 (12) ===== */
+  {id:"bank-01",scene:"bank",zh:"ATM 在哪里？我想取钱",en:"Where is an ATM? I want to withdraw cash.",gu:"એટીએમ ક્યાં છે? મારે પૈસા ઉપાડવા છે.",hi:"एटीएम कहाँ है? मुझे पैसे निकालने हैं।",note:"取现前确认手续费和单次限额"},
+  {id:"bank-02",scene:"bank",zh:"这台 ATM 能用外国 Visa 卡吗？",en:"Can I use a foreign Visa card in this ATM?",gu:"શું આ એટીએમમાં વિદેશી વિઝા કાર્ડ ચાલશે?",hi:"क्या इस एटीएम में विदेशी वीज़ा कार्ड चलेगा?",note:"中国 Visa 卡先问/看机器标识，别反复试错锁卡"},
+  {id:"bank-03",scene:"bank",zh:"ATM 把我的卡吞了，请帮帮我",en:"The ATM has kept my card. Please help me.",gu:"એટીએમે મારું કાર્ડ અંદર રાખી લીધું છે. મહેરબાની કરીને મને મદદ કરો.",hi:"एटीएम ने मेरा कार्ड अंदर रख लिया है। कृपया मेरी मदद कीजिए।",note:"记下 ATM 编号、时间和地点，联系发卡行"},
+  {id:"bank-04",scene:"bank",zh:"请给我换一些零钱，小面额的",en:"Please give me some change in small notes.",gu:"મહેરબાની કરીને મને નાની નોટોમાં છૂટા પૈસા આપો.",hi:"कृपया मुझे छोटे नोटों में छुट्टे पैसे दीजिए।",note:"坐车买小东西备 10/20/50 卢比"},
+  {id:"bank-05",scene:"bank",zh:"我想给手机充值",en:"I want to recharge my mobile phone.",gu:"મારે મારા મોબાઇલમાં રિચાર્જ કરાવવું છે.",hi:"मुझे अपने मोबाइल में रिचार्ज करवाना है।",note:"把手机号写下来给他核对"},
+  {id:"bank-06",scene:"bank",zh:"请帮我充值 200 卢比的流量套餐",en:"Please recharge a 200-rupee data pack for me.",gu:"મહેરબાની કરીને મારા માટે 200 રૂપિયાનું ડેટા પેક રિચાર્જ કરી આપો.",hi:"कृपया मेरे लिए 200 रुपये का डेटा पैक रिचार्ज कर दीजिए।",note:"金额可改，充值前确认运营商和套餐有效期"},
+  {id:"bank-07",scene:"bank",zh:"我想买一张 SIM 卡",en:"I want to buy a SIM card.",gu:"મારે એક સિમ કાર્ડ ખરીદવું છે.",hi:"मुझे एक सिम कार्ड खरीदना है।",note:"外国人办卡通常要护照和签证页"},
+  {id:"bank-08",scene:"bank",zh:"开通 SIM 卡需要什么证件？护照可以吗？",en:"What documents do I need for a SIM card? Is my passport enough?",gu:"સિમ કાર્ડ માટે કયા દસ્તાવેજો જોઈએ છે? શું મારો પાસપોર્ટ ચાલશે?",hi:"सिम कार्ड के लिए कौन से दस्तावेज़ चाहिए? क्या मेरा पासपोर्ट चलेगा?",note:"可能还要照片和当地联系人，按店员要求准备"},
+  {id:"bank-09",scene:"bank",zh:"我的手机没有信号，也没有网络",en:"My phone has no signal and no internet.",gu:"મારા ફોનમાં સિગ્નલ નથી અને ઇન્ટરનેટ પણ નથી.",hi:"मेरे फोन में सिग्नल नहीं है और इंटरनेट भी नहीं है।",note:"先开关飞行模式，不行再找营业厅"},
+  {id:"bank-10",scene:"bank",zh:"我的话费余额还剩多少？怎么查？",en:"How much balance is left on my phone? How can I check it?",gu:"મારા ફોનમાં કેટલું બેલેન્સ બાકી છે? હું તે કેવી રીતે ચેક કરી શકું?",hi:"मेरे फोन में कितना बैलेंस बचा है? मैं इसे कैसे चेक कर सकता हूँ?",note:"让他把查询代码写下来"},
+  {id:"bank-11",scene:"bank",zh:"刷卡失败了，可以再试一次吗？",en:"The card payment failed. Can we try once more?",gu:"કાર્ડથી ચૂકવણી નિષ્ફળ ગઈ છે. શું આપણે ફરી એક વાર પ્રયાસ કરી શકીએ?",hi:"कार्ड से भुगतान असफल हो गया है। क्या हम एक बार फिर कोशिश कर सकते हैं?",note:"先确认没重复扣款，保留失败小票"},
+  {id:"bank-12",scene:"bank",zh:"请给我交易回单",en:"Please give me the transaction receipt.",gu:"મહેરબાની કરીને મને ટ્રાન્ઝેક્શનની રસીદ આપો.",hi:"कृपया मुझे लेन-देन की रसीद दीजिए।",note:"取现/刷卡/充值后留凭证对账"},
+
+  /* ===== weather 天气/问路 (12) ===== */
+  {id:"weather-01",scene:"weather",zh:"今天会下雨吗？",en:"Will it rain today?",gu:"શું આજે વરસાદ પડશે?",hi:"क्या आज बारिश होगी?",note:"雨季出门前问，记得带伞"},
+  {id:"weather-02",scene:"weather",zh:"明天天气怎么样？会很热吗？",en:"How will the weather be tomorrow? Will it be very hot?",gu:"આવતીકાલે હવામાન કેવું રહેશે? શું બહુ ગરમી પડશે?",hi:"कल मौसम कैसा रहेगा? क्या बहुत गर्मी पड़ेगी?",note:"安排外出/施工前问"},
+  {id:"weather-03",scene:"weather",zh:"雨下得很大，我等雨停了再走",en:"It is raining heavily. I will wait until the rain stops.",gu:"બહુ વરસાદ પડી રહ્યો છે. વરસાદ બંધ થાય પછી હું જઈશ.",hi:"बहुत बारिश हो रही है। बारिश बंद होने के बाद मैं जाऊँगा।",note:"跟司机/同事说明为什么迟到"},
+  {id:"weather-04",scene:"weather",zh:"哪里可以避雨？",en:"Where can I take shelter from the rain?",gu:"વરસાદથી બચવા માટે હું ક્યાં ઊભો રહી શકું?",hi:"बारिश से बचने के लिए मैं कहाँ खड़ा हो सकता हूँ?",note:"找店铺屋檐/公交站，打雷别站在树下"},
+  {id:"weather-05",scene:"weather",zh:"今天太热了，我需要喝水休息一下",en:"It is too hot today. I need to drink water and rest for a while.",gu:"આજે બહુ ગરમી છે. મારે પાણી પીવું છે અને થોડો આરામ કરવો છે.",hi:"आज बहुत गर्मी है। मुझे पानी पीना है और थोड़ा आराम करना है।",note:"头晕恶心可能是中暑，去阴凉处并求助"},
+  {id:"weather-06",scene:"weather",zh:"苏拉特火车站怎么走？",en:"How do I get to Surat railway station?",gu:"સુરત રેલવે સ્ટેશન કેવી રીતે જવાય?",hi:"सूरत रेलवे स्टेशन कैसे जाऊँ?",note:"配合地图，让他指方向或帮叫车"},
+  {id:"weather-07",scene:"weather",zh:"这个地方离这里远吗？走路要多久？",en:"Is this place far from here? How long does it take to walk there?",gu:"શું આ જગ્યા અહીંથી દૂર છે? ચાલીને જવામાં કેટલો સમય લાગશે?",hi:"क्या यह जगह यहाँ से दूर है? पैदल जाने में कितना समय लगेगा?",note:"把地名/地图给他看，让他写分钟数"},
+  {id:"weather-08",scene:"weather",zh:"请在地图上指给我看，往哪个方向走？",en:"Please show me on the map. Which direction should I go?",gu:"મહેરબાની કરીને મને નકશામાં બતાવો. મારે કઈ દિશામાં જવું જોઈએ?",hi:"कृपया मुझे नक्शे में दिखाइए। मुझे किस दिशा में जाना चाहिए?",note:"打开手机地图递给他指"},
+  {id:"weather-09",scene:"weather",zh:"我要去 Kamrej，怎么坐车？",en:"I want to go to Kamrej. How can I get there by bus or auto?",gu:"મારે કામરેજ જવું છે. બસ અથવા રિક્ષાથી કેવી રીતે જવાય?",hi:"मुझे कामरेज जाना है। बस या ऑटो से कैसे जाऊँ?",note:"当地三轮常叫 rickshaw/auto，上车前先问价"},
+  {id:"weather-10",scene:"weather",zh:"公交车站在哪里？哪路车到那里？",en:"Where is the bus stop? Which bus goes there?",gu:"બસ સ્ટોપ ક્યાં છે? ત્યાં કઈ બસ જાય છે?",hi:"बस स्टॉप कहाँ है? वहाँ कौन सी बस जाती है?",note:"让他把车号写下来"},
+  {id:"weather-11",scene:"weather",zh:"这条路对吗？我是不是走错了？",en:"Is this the right road? Have I taken the wrong way?",gu:"શું આ રસ્તો સાચો છે? શું હું ખોટા રસ્તે આવી ગયો છું?",hi:"क्या यह रास्ता सही है? क्या मैं गलत रास्ते पर आ गया हूँ?",note:"把目的地地图给他确认"},
+  {id:"weather-12",scene:"weather",zh:"前面路被水淹了，能过去吗？",en:"The road ahead is flooded. Can we pass through?",gu:"આગળ રસ્તા પર પાણી ભરાયું છે. શું આપણે ત્યાંથી પસાર થઈ શકીએ?",hi:"आगे रास्ते पर पानी भरा है। क्या हम वहाँ से निकल सकते हैं?",note:"雨季积水别硬闯，绕路或等水退"}
+];
