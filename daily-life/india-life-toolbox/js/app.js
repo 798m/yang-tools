@@ -13,6 +13,7 @@
     calendar: ["mod-calendar", "CalendarModule"],
     flashcards: ["mod-flashcards", "FlashcardsModule"],
     travel: ["mod-travel", "TravelModule"],
+    health: ["mod-health", "HealthModule"],
     utils: ["mod-utils", "UtilsModule"]
   };
 
@@ -59,7 +60,9 @@
 
   function show(tab) {
     document.querySelectorAll(".tab").forEach(function (b) {
-      b.classList.toggle("active", b.dataset.tab === tab);
+      var on = b.dataset.tab === tab;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
     });
     document.querySelectorAll(".panel").forEach(function (p) {
       p.classList.toggle("active", p.id === "panel-" + tab);
@@ -91,12 +94,19 @@
     var g = e.target.closest("[data-goto]");
     if (g) show(g.dataset.goto);
   });
+  // 首页功能卡片（article）支持键盘 Enter/空格打开
+  document.body.addEventListener("keydown", function (e) {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    var g = e.target.closest ? e.target.closest("[data-goto]") : null;
+    if (g && g.tagName !== "BUTTON") { e.preventDefault(); show(g.dataset.goto); }
+  });
 
   // 主题
   var themeBtn = document.getElementById("themeBtn");
   function applyTheme(t) {
     document.documentElement.dataset.theme = t;
-    themeBtn.textContent = t === "dark" ? "☀️ 浅色" : "🌙 深色";
+    themeBtn.innerHTML = t === "dark" ? '<span aria-hidden="true">☀️</span> 浅色' : '<span aria-hidden="true">🌙</span> 深色';
+    themeBtn.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
     window.ILT.store.set("ilt_theme", t);
   }
   applyTheme(window.ILT.store.get("ilt_theme", "light"));

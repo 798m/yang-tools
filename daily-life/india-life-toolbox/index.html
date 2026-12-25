@@ -20,63 +20,65 @@
       <p>India Life Toolbox · 离线可用 · 数据只存本机</p>
     </div>
   </div>
-  <button id="themeBtn" class="btn ghost" type="button" title="切换深色/浅色">🌙 深色</button>
+  <button id="themeBtn" class="btn ghost" type="button" title="切换深色/浅色" aria-label="切换深色/浅色模式" aria-pressed="false"><span aria-hidden="true">🌙</span> 深色</button>
 </header>
 
-<nav class="tabs" id="tabs" aria-label="功能">
-  <button data-tab="home" class="tab active">🏠 首页</button>
-  <button data-tab="phrases" class="tab">🗣️ 双语卡片</button>
-  <button data-tab="money" class="tab">💱 汇率</button>
-  <button data-tab="shopping" class="tab">🛒 购物记账</button>
-  <button data-tab="units" class="tab">📐 单位换算</button>
-  <button data-tab="phones" class="tab">📱 手机比价</button>
-  <button data-tab="emergency" class="tab">🆘 紧急卡</button>
-  <button data-tab="dictionary" class="tab">📖 双语词典</button>
-  <button data-tab="calendar" class="tab">📅 节日时间</button>
-  <button data-tab="flashcards" class="tab">🎴 英语闪卡</button>
-  <button data-tab="travel" class="tab">🚆 出行助手</button>
-  <button data-tab="utils" class="tab">🧮 小工具</button>
+<nav class="tabs" id="tabs" role="tablist" aria-label="功能导航">
+  <button type="button" role="tab" id="tab-home" data-tab="home" class="tab active" aria-selected="true" aria-controls="panel-home" aria-label="首页"><span aria-hidden="true">🏠</span> 首页</button>
+  <button type="button" role="tab" id="tab-phrases" data-tab="phrases" class="tab" aria-selected="false" aria-controls="panel-phrases" aria-label="双语卡片"><span aria-hidden="true">🗣️</span> 双语卡片</button>
+  <button type="button" role="tab" id="tab-money" data-tab="money" class="tab" aria-selected="false" aria-controls="panel-money" aria-label="汇率"><span aria-hidden="true">💱</span> 汇率</button>
+  <button type="button" role="tab" id="tab-shopping" data-tab="shopping" class="tab" aria-selected="false" aria-controls="panel-shopping" aria-label="购物记账"><span aria-hidden="true">🛒</span> 购物记账</button>
+  <button type="button" role="tab" id="tab-units" data-tab="units" class="tab" aria-selected="false" aria-controls="panel-units" aria-label="单位换算"><span aria-hidden="true">📐</span> 单位换算</button>
+  <button type="button" role="tab" id="tab-phones" data-tab="phones" class="tab" aria-selected="false" aria-controls="panel-phones" aria-label="手机比价"><span aria-hidden="true">📱</span> 手机比价</button>
+  <button type="button" role="tab" id="tab-emergency" data-tab="emergency" class="tab" aria-selected="false" aria-controls="panel-emergency" aria-label="紧急卡"><span aria-hidden="true">🆘</span> 紧急卡</button>
+  <button type="button" role="tab" id="tab-dictionary" data-tab="dictionary" class="tab" aria-selected="false" aria-controls="panel-dictionary" aria-label="双语词典"><span aria-hidden="true">📖</span> 双语词典</button>
+  <button type="button" role="tab" id="tab-calendar" data-tab="calendar" class="tab" aria-selected="false" aria-controls="panel-calendar" aria-label="节日时间"><span aria-hidden="true">📅</span> 节日时间</button>
+  <button type="button" role="tab" id="tab-flashcards" data-tab="flashcards" class="tab" aria-selected="false" aria-controls="panel-flashcards" aria-label="英语闪卡"><span aria-hidden="true">🎴</span> 英语闪卡</button>
+  <button type="button" role="tab" id="tab-travel" data-tab="travel" class="tab" aria-selected="false" aria-controls="panel-travel" aria-label="出行助手"><span aria-hidden="true">🚆</span> 出行助手</button>
+  <button type="button" role="tab" id="tab-health" data-tab="health" class="tab" aria-selected="false" aria-controls="panel-health" aria-label="健康助手"><span aria-hidden="true">❤️</span> 健康助手</button>
+  <button type="button" role="tab" id="tab-utils" data-tab="utils" class="tab" aria-selected="false" aria-controls="panel-utils" aria-label="小工具"><span aria-hidden="true">🧮</span> 小工具</button>
 </nav>
 </div>
 
 <main id="app">
-  <section id="panel-home" class="panel active">
+  <section id="panel-home" class="panel active" role="tabpanel" aria-labelledby="tab-home">
     <div class="hero card">
       <h2>在印度过日子，这一个页面就够了</h2>
       <p>不懂英语也不怕：点开双语卡片，把手机递给外卖员、司机或店员看，对方看英文/古吉拉特语/印地语，你看中文。所有数据只存在你手机浏览器里，不上传、不联网也能用。</p>
       <div class="hero-actions">
-        <button class="btn primary" data-goto="phrases">🗣️ 打开双语卡片</button>
-        <button class="btn" data-goto="emergency">🆘 我的紧急卡</button>
-        <button class="btn" data-goto="money">💱 算汇率</button>
+        <button type="button" class="btn primary" data-goto="phrases" aria-label="打开双语卡片"><span aria-hidden="true">🗣️</span> 打开双语卡片</button>
+        <button type="button" class="btn" data-goto="emergency" aria-label="我的紧急卡"><span aria-hidden="true">🆘</span> 我的紧急卡</button>
+        <button type="button" class="btn" data-goto="money" aria-label="算汇率"><span aria-hidden="true">💱</span> 算汇率</button>
       </div>
       <p class="hint" id="clockLine"></p>
     </div>
     <div class="grid cards">
-      <article class="card feature" data-goto="phrases"><h3>🗣️ 双语应急卡片</h3><p>外卖、打车、购物、医院、酒店、求助，中/英/古/印四语对照，点击放大、复制、朗读。</p></article>
-      <article class="card feature" data-goto="money"><h3>💱 汇率换算</h3><p>INR / CNY / USD 互换，汇率可手动改，自动保存换算历史。</p></article>
-      <article class="card feature" data-goto="shopping"><h3>🛒 购物清单 + 记账</h3><p>买菜清单勾选、日常开销分类统计，一键导出 CSV 备份。</p></article>
-      <article class="card feature" data-goto="units"><h3>📐 单位换算</h3><p>温度、长度、重量、面积、体积，还有 lakh / crore 印度计数法。</p></article>
-      <article class="card feature" data-goto="phones"><h3>📱 手机价格对比</h3><p>录入印度价和中国价，并排比参数、算差价。</p></article>
-      <article class="card feature" data-goto="emergency"><h3>🆘 紧急信息卡</h3><p>地址电话大字卡片，打印或截图，递给司机和外卖员看。</p></article>
-      <article class="card feature" data-goto="utils"><h3>🧮 通用小工具</h3><p>密码生成、字数统计、JSON 格式化、时间戳与颜色转换。</p></article>
-      <article class="card feature"><h3>📴 怎么离线用？</h3><p>把整个文件夹下载到手机，用浏览器打开 index.html 即可；也可以收藏本页。清浏览器缓存会清掉本地数据，记账记得定期导出 CSV。</p></article>
+      <article class="card feature" data-goto="phrases" role="button" tabindex="0" aria-label="打开双语应急卡片"><h3><span aria-hidden="true">🗣️</span> 双语应急卡片</h3><p>外卖、打车、购物、医院、酒店、求助，中/英/古/印四语对照，点击放大、复制、朗读。</p></article>
+      <article class="card feature" data-goto="money" role="button" tabindex="0" aria-label="打开汇率换算"><h3><span aria-hidden="true">💱</span> 汇率换算</h3><p>INR / CNY / USD 互换，汇率可手动改，自动保存换算历史。</p></article>
+      <article class="card feature" data-goto="shopping" role="button" tabindex="0" aria-label="打开购物清单 + 记账"><h3><span aria-hidden="true">🛒</span> 购物清单 + 记账</h3><p>买菜清单勾选、日常开销分类统计，一键导出 CSV 备份。</p></article>
+      <article class="card feature" data-goto="units" role="button" tabindex="0" aria-label="打开单位换算"><h3><span aria-hidden="true">📐</span> 单位换算</h3><p>温度、长度、重量、面积、体积，还有 lakh / crore 印度计数法。</p></article>
+      <article class="card feature" data-goto="phones" role="button" tabindex="0" aria-label="打开手机价格对比"><h3><span aria-hidden="true">📱</span> 手机价格对比</h3><p>录入印度价和中国价，并排比参数、算差价。</p></article>
+      <article class="card feature" data-goto="emergency" role="button" tabindex="0" aria-label="打开紧急信息卡"><h3><span aria-hidden="true">🆘</span> 紧急信息卡</h3><p>地址电话大字卡片，打印或截图，递给司机和外卖员看。</p></article>
+      <article class="card feature" data-goto="utils" role="button" tabindex="0" aria-label="打开通用小工具"><h3><span aria-hidden="true">🧮</span> 通用小工具</h3><p>密码生成、字数统计、JSON 格式化、时间戳与颜色转换。</p></article>
+      <article class="card feature"><h3><span aria-hidden="true">📴</span> 怎么离线用？</h3><p>把整个文件夹下载到手机，用浏览器打开 index.html 即可；也可以收藏本页。清浏览器缓存会清掉本地数据，记账记得定期导出 CSV。</p></article>
     </div>
     <div class="card">
-      <h3>⚡ 常用速查</h3>
+      <h3><span aria-hidden="true">⚡</span> 常用速查</h3>
       <div class="grid" id="quickFacts"></div>
     </div>
   </section>
-  <section id="panel-phrases" class="panel"><div id="mod-phrases"></div></section>
-  <section id="panel-money" class="panel"><div id="mod-money"></div></section>
-  <section id="panel-shopping" class="panel"><div id="mod-shopping"></div></section>
-  <section id="panel-units" class="panel"><div id="mod-units"></div></section>
-  <section id="panel-phones" class="panel"><div id="mod-phones"></div></section>
-  <section id="panel-emergency" class="panel"><div id="mod-emergency"></div></section>
-  <section id="panel-dictionary" class="panel"><div id="mod-dictionary"></div></section>
-  <section id="panel-calendar" class="panel"><div id="mod-calendar"></div></section>
-  <section id="panel-flashcards" class="panel"><div id="mod-flashcards"></div></section>
-  <section id="panel-travel" class="panel"><div id="mod-travel"></div></section>
-  <section id="panel-utils" class="panel"><div id="mod-utils"></div></section>
+  <section id="panel-phrases" class="panel" role="tabpanel" aria-labelledby="tab-phrases"><div id="mod-phrases"></div></section>
+  <section id="panel-money" class="panel" role="tabpanel" aria-labelledby="tab-money"><div id="mod-money"></div></section>
+  <section id="panel-shopping" class="panel" role="tabpanel" aria-labelledby="tab-shopping"><div id="mod-shopping"></div></section>
+  <section id="panel-units" class="panel" role="tabpanel" aria-labelledby="tab-units"><div id="mod-units"></div></section>
+  <section id="panel-phones" class="panel" role="tabpanel" aria-labelledby="tab-phones"><div id="mod-phones"></div></section>
+  <section id="panel-emergency" class="panel" role="tabpanel" aria-labelledby="tab-emergency"><div id="mod-emergency"></div></section>
+  <section id="panel-dictionary" class="panel" role="tabpanel" aria-labelledby="tab-dictionary"><div id="mod-dictionary"></div></section>
+  <section id="panel-calendar" class="panel" role="tabpanel" aria-labelledby="tab-calendar"><div id="mod-calendar"></div></section>
+  <section id="panel-flashcards" class="panel" role="tabpanel" aria-labelledby="tab-flashcards"><div id="mod-flashcards"></div></section>
+  <section id="panel-travel" class="panel" role="tabpanel" aria-labelledby="tab-travel"><div id="mod-travel"></div></section>
+  <section id="panel-health" class="panel" role="tabpanel" aria-labelledby="tab-health"><div id="mod-health"></div></section>
+  <section id="panel-utils" class="panel" role="tabpanel" aria-labelledby="tab-utils"><div id="mod-utils"></div></section>
 </main>
 
 <footer class="footer">
@@ -96,6 +98,7 @@
 <script src="js/calendar.js"></script>
 <script src="js/flashcards.js"></script>
 <script src="js/travel.js"></script>
+<script src="js/health.js"></script>
 <script src="js/utils-tools.js"></script>
 <script src="js/app.js"></script>
 </body>
